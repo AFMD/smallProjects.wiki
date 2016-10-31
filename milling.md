@@ -3,3 +3,9 @@ Aluminum:
 
 Cutter:
 KODIAK149946
+
+Al supplier:
+http://www.durbinmetals.co.uk/
+
+Cutting tool supplier:
+indtech
